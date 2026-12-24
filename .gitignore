@@ -1,3 +1,4 @@
 genai
 genai/*
 .env
+.gitignore
