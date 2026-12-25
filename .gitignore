@@ -2,3 +2,9 @@ genai
 genai/*
 .env
 .gitignore
+jnote
+jnote/*
+storage
+storage/*
+Documents
+Documents/*
