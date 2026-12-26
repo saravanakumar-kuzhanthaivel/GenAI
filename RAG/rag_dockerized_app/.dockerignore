@@ -1,0 +1,21 @@
+# Secrets and environment files: never send them in the Docker build context.
+.env
+.env.*
+!.env.example
+
+# Local environments and source-control metadata.
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+.git/
+.gitignore
+.pytest_cache/
+.mypy_cache/
+
+# Persistent runtime data is mounted as Docker volumes, not copied into images.
+storage/
+
+# Local development artefacts.
+*.log
+.DS_Store

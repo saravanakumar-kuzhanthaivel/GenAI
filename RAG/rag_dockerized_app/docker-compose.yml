@@ -1,0 +1,51 @@
+services:
+  backend:
+    container_name: rag-backend
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file:
+      - .env
+    environment:
+      # Ollama is installed and runs on the Windows host, not in either container.
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      HF_HOME: /home/raguser/.cache/huggingface
+    ports:
+      - "8000:8000"
+    volumes:
+      - rag_storage:/app/storage
+      - huggingface_cache:/home/raguser/.cache/huggingface
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/docs', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      start_period: 120s
+      retries: 5
+
+  frontend:
+    container_name: rag-frontend
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    environment:
+      # Docker Compose service DNS name, not localhost.
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  rag_storage:
+    name: rag_application_storage
+  huggingface_cache:
+    name: rag_huggingface_cache
