@@ -20,7 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 load_dotenv(ROOT / '.env')
-os.environ['LANGSMITH_TRACING'] = 'false'
+os.environ["LANGSMITH_TRACING"] = "false"
+os.environ["LANGSMITH_PROJECT"] = "RAG APP1"
 
 FAISS_PATH = Path(__file__).resolve().parent / 'data' / 'faiss_index'
 CURRENT_FILE = FAISS_PATH / 'CURRENT'
