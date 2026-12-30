@@ -1,0 +1,458 @@
+[
+  {
+    "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+    "nodes": [
+      {
+        "id": "Government Of Tamil Nadu",
+        "type": "Department"
+      },
+      {
+        "id": "Agriculture - Farmers Welfare Department",
+        "type": "Department"
+      },
+      {
+        "id": "Unemployed Youth Employment Generation Programme (Uyegp)",
+        "type": "Scheme"
+      },
+      {
+        "id": "Integrated Scheme For Oilseeds, Oilpalm And Maize (Isopom)",
+        "type": "Scheme"
+      },
+      {
+        "id": "Farmers Interest Group (Fig)",
+        "type": "Beneficiary"
+      },
+      {
+        "id": "Micro, Small And Medium Enterprises",
+        "type": "Beneficiary"
+      },
+      {
+        "id": "Tansidco Industrial Estates",
+        "type": "Department"
+      },
+      {
+        "id": "Sipcot Industrial Estates",
+        "type": "Department"
+      },
+      {
+        "id": "National Informatics Centre",
+        "type": "Department"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "Government Of Tamil Nadu",
+        "source_type": "Department",
+        "type": "HAS_APPLICATION_PROCESS",
+        "target": "Agriculture - Farmers Welfare Department",
+        "target_type": "Department"
+      },
+      {
+        "source": "Agriculture - Farmers Welfare Department",
+        "source_type": "Department",
+        "type": "OFFERED_BY",
+        "target": "Unemployed Youth Employment Generation Programme (Uyegp)",
+        "target_type": "Scheme"
+      },
+      {
+        "source": "Agriculture - Farmers Welfare Department",
+        "source_type": "Department",
+        "type": "OFFERED_BY",
+        "target": "Integrated Scheme For Oilseeds, Oilpalm And Maize (Isopom)",
+        "target_type": "Scheme"
+      },
+      {
+        "source": "Unemployed Youth Employment Generation Programme (Uyegp)",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Farmers Interest Group (Fig)",
+        "target_type": "Beneficiary"
+      },
+      {
+        "source": "Integrated Scheme For Oilseeds, Oilpalm And Maize (Isopom)",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Micro, Small And Medium Enterprises",
+        "target_type": "Beneficiary"
+      },
+      {
+        "source": "Government Of Tamil Nadu",
+        "source_type": "Department",
+        "type": "HAS_APPLICATION_PROCESS",
+        "target": "Tansidco Industrial Estates",
+        "target_type": "Department"
+      },
+      {
+        "source": "Government Of Tamil Nadu",
+        "source_type": "Department",
+        "type": "HAS_APPLICATION_PROCESS",
+        "target": "Sipcot Industrial Estates",
+        "target_type": "Department"
+      },
+      {
+        "source": "Government Of Tamil Nadu",
+        "source_type": "Department",
+        "type": "HAS_APPLICATION_PROCESS",
+        "target": "National Informatics Centre",
+        "target_type": "Department"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+    "nodes": [
+      {
+        "id": "Government Of Tamil Nadu",
+        "type": "Department"
+      },
+      {
+        "id": "Agriculture - Farmers Welfare Department",
+        "type": "Department"
+      },
+      {
+        "id": "Training To Farmers",
+        "type": "Scheme"
+      },
+      {
+        "id": "Farmers",
+        "type": "Beneficiary"
+      },
+      {
+        "id": "Small/Marginal Farmers",
+        "type": "Beneficiary"
+      },
+      {
+        "id": "Sc/St Farmers",
+        "type": "Beneficiary"
+      },
+      {
+        "id": "Women Farmers/Women Groups",
+        "type": "Beneficiary"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "Training To Farmers",
+        "source_type": "Scheme",
+        "type": "OFFERED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "target_type": "Department"
+      },
+      {
+        "source": "Training To Farmers",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Farmers",
+        "target_type": "Beneficiary"
+      },
+      {
+        "source": "Training To Farmers",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Small/Marginal Farmers",
+        "target_type": "Beneficiary"
+      },
+      {
+        "source": "Training To Farmers",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Sc/St Farmers",
+        "target_type": "Beneficiary"
+      },
+      {
+        "source": "Training To Farmers",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Women Farmers/Women Groups",
+        "target_type": "Beneficiary"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+    "nodes": [
+      {
+        "id": "Government Of Tamil Nadu",
+        "type": "Department"
+      },
+      {
+        "id": "Agriculture - Farmers Welfare Department",
+        "type": "Department"
+      },
+      {
+        "id": "Production Of Foundation And Certified Seeds",
+        "type": "Scheme"
+      },
+      {
+        "id": "Farmers",
+        "type": "Beneficiary"
+      },
+      {
+        "id": "Subsidy",
+        "type": "Benefit"
+      },
+      {
+        "id": "Assistant Agricultural Officer",
+        "type": "Applicationprocess"
+      },
+      {
+        "id": "Agricultural Officer / Deputy Agricultural Officer",
+        "type": "Applicationprocess"
+      },
+      {
+        "id": "Assistant Director Of Agriculture",
+        "type": "Applicationprocess"
+      },
+      {
+        "id": "Joint Director Of Agriculture",
+        "type": "Applicationprocess"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "Production Of Foundation And Certified Seeds",
+        "source_type": "Scheme",
+        "type": "OFFERED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "target_type": "Department"
+      },
+      {
+        "source": "Production Of Foundation And Certified Seeds",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Farmers",
+        "target_type": "Beneficiary"
+      },
+      {
+        "source": "Production Of Foundation And Certified Seeds",
+        "source_type": "Scheme",
+        "type": "HAS_ELIGIBILITY",
+        "target": "Subsidy",
+        "target_type": "Benefit"
+      },
+      {
+        "source": "Production Of Foundation And Certified Seeds",
+        "source_type": "Scheme",
+        "type": "REQUIRES_DOCUMENT",
+        "target": "Assistant Agricultural Officer",
+        "target_type": "Applicationprocess"
+      },
+      {
+        "source": "Production Of Foundation And Certified Seeds",
+        "source_type": "Scheme",
+        "type": "REQUIRES_DOCUMENT",
+        "target": "Agricultural Officer / Deputy Agricultural Officer",
+        "target_type": "Applicationprocess"
+      },
+      {
+        "source": "Production Of Foundation And Certified Seeds",
+        "source_type": "Scheme",
+        "type": "REQUIRES_DOCUMENT",
+        "target": "Assistant Director Of Agriculture",
+        "target_type": "Applicationprocess"
+      },
+      {
+        "source": "Production Of Foundation And Certified Seeds",
+        "source_type": "Scheme",
+        "type": "REQUIRES_DOCUMENT",
+        "target": "Joint Director Of Agriculture",
+        "target_type": "Applicationprocess"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+    "nodes": [
+      {
+        "id": "Government Of Tamil Nadu",
+        "type": "Department"
+      },
+      {
+        "id": "Agriculture - Farmers Welfare Department",
+        "type": "Department"
+      },
+      {
+        "id": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "type": "Scheme"
+      },
+      {
+        "id": "Farmers",
+        "type": "Beneficiary"
+      },
+      {
+        "id": "Subsidy",
+        "type": "Benefit"
+      },
+      {
+        "id": "Income",
+        "type": "Eligibility"
+      },
+      {
+        "id": "Age From",
+        "type": "Eligibility"
+      },
+      {
+        "id": "Age To",
+        "type": "Eligibility"
+      },
+      {
+        "id": "Community",
+        "type": "Eligibility"
+      },
+      {
+        "id": "Assistant Agricultural Officer",
+        "type": "Applicationprocess"
+      },
+      {
+        "id": "Agricultural Officer / Deputy Agricultural Officer",
+        "type": "Applicationprocess"
+      },
+      {
+        "id": "Assistant Director Of Agriculture",
+        "type": "Applicationprocess"
+      },
+      {
+        "id": "Joint Director Of Agriculture",
+        "type": "Applicationprocess"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "OFFERED_BY",
+        "target": "Government Of Tamil Nadu",
+        "target_type": "Department"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Farmers",
+        "target_type": "Beneficiary"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "HAS_ELIGIBILITY",
+        "target": "Subsidy",
+        "target_type": "Benefit"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "HAS_ELIGIBILITY",
+        "target": "Income",
+        "target_type": "Eligibility"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "HAS_ELIGIBILITY",
+        "target": "Age From",
+        "target_type": "Eligibility"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "HAS_ELIGIBILITY",
+        "target": "Age To",
+        "target_type": "Eligibility"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "HAS_ELIGIBILITY",
+        "target": "Community",
+        "target_type": "Eligibility"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "REQUIRES_DOCUMENT",
+        "target": "Assistant Agricultural Officer",
+        "target_type": "Applicationprocess"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "REQUIRES_DOCUMENT",
+        "target": "Agricultural Officer / Deputy Agricultural Officer",
+        "target_type": "Applicationprocess"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "REQUIRES_DOCUMENT",
+        "target": "Assistant Director Of Agriculture",
+        "target_type": "Applicationprocess"
+      },
+      {
+        "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+        "source_type": "Scheme",
+        "type": "REQUIRES_DOCUMENT",
+        "target": "Joint Director Of Agriculture",
+        "target_type": "Applicationprocess"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+    "nodes": [
+      {
+        "id": "Government Of Tamil Nadu",
+        "type": "Department"
+      },
+      {
+        "id": "Agriculture - Farmers Welfare Department",
+        "type": "Department"
+      },
+      {
+        "id": "Distribution Of Rhizobium Packets - Oilseeds",
+        "type": "Scheme"
+      },
+      {
+        "id": "Farmers",
+        "type": "Beneficiary"
+      },
+      {
+        "id": "Subsidy",
+        "type": "Benefit"
+      },
+      {
+        "id": "Application Submission Process",
+        "type": "Applicationprocess"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "Distribution Of Rhizobium Packets - Oilseeds",
+        "source_type": "Scheme",
+        "type": "BENEFITS",
+        "target": "Farmers",
+        "target_type": "Beneficiary"
+      },
+      {
+        "source": "Distribution Of Rhizobium Packets - Oilseeds",
+        "source_type": "Scheme",
+        "type": "OFFERED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "target_type": "Department"
+      },
+      {
+        "source": "Distribution Of Rhizobium Packets - Oilseeds",
+        "source_type": "Scheme",
+        "type": "HAS_ELIGIBILITY",
+        "target": "Subsidy",
+        "target_type": "Benefit"
+      },
+      {
+        "source": "Distribution Of Rhizobium Packets - Oilseeds",
+        "source_type": "Scheme",
+        "type": "HAS_APPLICATION_PROCESS",
+        "target": "Application Submission Process",
+        "target_type": "Applicationprocess"
+      }
+    ]
+  }
+]

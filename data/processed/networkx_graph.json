@@ -1,0 +1,177 @@
+[
+  {
+    "subject": "Government Of Tamil Nadu",
+    "predicate": "HAS_APPLICATION_PROCESS",
+    "object": "Agriculture - Farmers Welfare Department"
+  },
+  {
+    "subject": "Agriculture - Farmers Welfare Department",
+    "predicate": "OFFERED_BY",
+    "object": "Unemployed Youth Employment Generation Programme (Uyegp)"
+  },
+  {
+    "subject": "Agriculture - Farmers Welfare Department",
+    "predicate": "OFFERED_BY",
+    "object": "Integrated Scheme For Oilseeds, Oilpalm And Maize (Isopom)"
+  },
+  {
+    "subject": "Unemployed Youth Employment Generation Programme (Uyegp)",
+    "predicate": "BENEFITS",
+    "object": "Farmers Interest Group (Fig)"
+  },
+  {
+    "subject": "Integrated Scheme For Oilseeds, Oilpalm And Maize (Isopom)",
+    "predicate": "BENEFITS",
+    "object": "Micro, Small And Medium Enterprises"
+  },
+  {
+    "subject": "Government Of Tamil Nadu",
+    "predicate": "HAS_APPLICATION_PROCESS",
+    "object": "Tansidco Industrial Estates"
+  },
+  {
+    "subject": "Government Of Tamil Nadu",
+    "predicate": "HAS_APPLICATION_PROCESS",
+    "object": "Sipcot Industrial Estates"
+  },
+  {
+    "subject": "Government Of Tamil Nadu",
+    "predicate": "HAS_APPLICATION_PROCESS",
+    "object": "National Informatics Centre"
+  },
+  {
+    "subject": "Training To Farmers",
+    "predicate": "OFFERED_BY",
+    "object": "Agriculture - Farmers Welfare Department"
+  },
+  {
+    "subject": "Training To Farmers",
+    "predicate": "BENEFITS",
+    "object": "Farmers"
+  },
+  {
+    "subject": "Training To Farmers",
+    "predicate": "BENEFITS",
+    "object": "Small/Marginal Farmers"
+  },
+  {
+    "subject": "Training To Farmers",
+    "predicate": "BENEFITS",
+    "object": "Sc/St Farmers"
+  },
+  {
+    "subject": "Training To Farmers",
+    "predicate": "BENEFITS",
+    "object": "Women Farmers/Women Groups"
+  },
+  {
+    "subject": "Production Of Foundation And Certified Seeds",
+    "predicate": "OFFERED_BY",
+    "object": "Agriculture - Farmers Welfare Department"
+  },
+  {
+    "subject": "Production Of Foundation And Certified Seeds",
+    "predicate": "BENEFITS",
+    "object": "Farmers"
+  },
+  {
+    "subject": "Production Of Foundation And Certified Seeds",
+    "predicate": "HAS_ELIGIBILITY",
+    "object": "Subsidy"
+  },
+  {
+    "subject": "Production Of Foundation And Certified Seeds",
+    "predicate": "REQUIRES_DOCUMENT",
+    "object": "Assistant Agricultural Officer"
+  },
+  {
+    "subject": "Production Of Foundation And Certified Seeds",
+    "predicate": "REQUIRES_DOCUMENT",
+    "object": "Agricultural Officer / Deputy Agricultural Officer"
+  },
+  {
+    "subject": "Production Of Foundation And Certified Seeds",
+    "predicate": "REQUIRES_DOCUMENT",
+    "object": "Assistant Director Of Agriculture"
+  },
+  {
+    "subject": "Production Of Foundation And Certified Seeds",
+    "predicate": "REQUIRES_DOCUMENT",
+    "object": "Joint Director Of Agriculture"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "OFFERED_BY",
+    "object": "Government Of Tamil Nadu"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "BENEFITS",
+    "object": "Farmers"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "HAS_ELIGIBILITY",
+    "object": "Subsidy"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "HAS_ELIGIBILITY",
+    "object": "Income"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "HAS_ELIGIBILITY",
+    "object": "Age From"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "HAS_ELIGIBILITY",
+    "object": "Age To"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "HAS_ELIGIBILITY",
+    "object": "Community"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "REQUIRES_DOCUMENT",
+    "object": "Assistant Agricultural Officer"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "REQUIRES_DOCUMENT",
+    "object": "Agricultural Officer / Deputy Agricultural Officer"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "REQUIRES_DOCUMENT",
+    "object": "Assistant Director Of Agriculture"
+  },
+  {
+    "subject": "Distribution Of Nuclear Poly Hedrosis Virus",
+    "predicate": "REQUIRES_DOCUMENT",
+    "object": "Joint Director Of Agriculture"
+  },
+  {
+    "subject": "Distribution Of Rhizobium Packets - Oilseeds",
+    "predicate": "BENEFITS",
+    "object": "Farmers"
+  },
+  {
+    "subject": "Distribution Of Rhizobium Packets - Oilseeds",
+    "predicate": "OFFERED_BY",
+    "object": "Agriculture - Farmers Welfare Department"
+  },
+  {
+    "subject": "Distribution Of Rhizobium Packets - Oilseeds",
+    "predicate": "HAS_ELIGIBILITY",
+    "object": "Subsidy"
+  },
+  {
+    "subject": "Distribution Of Rhizobium Packets - Oilseeds",
+    "predicate": "HAS_APPLICATION_PROCESS",
+    "object": "Application Submission Process"
+  }
+]

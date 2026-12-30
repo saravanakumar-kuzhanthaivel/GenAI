@@ -1,0 +1,441 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "Department",
+      "id": "Government Of Tamil Nadu"
+    },
+    {
+      "type": "Department",
+      "id": "Agriculture - Farmers Welfare Department"
+    },
+    {
+      "type": "Scheme",
+      "id": "Unemployed Youth Employment Generation Programme (Uyegp)"
+    },
+    {
+      "type": "Scheme",
+      "id": "Integrated Scheme For Oilseeds, Oilpalm And Maize (Isopom)"
+    },
+    {
+      "type": "Scheme",
+      "id": "Micro, Small And Medium Enterprises"
+    },
+    {
+      "type": "Scheme",
+      "id": "Farmers Training"
+    },
+    {
+      "type": "Scheme",
+      "id": "Skill Development Training Schemes"
+    },
+    {
+      "type": "Scheme",
+      "id": "Technology Development Fund"
+    },
+    {
+      "type": "Benefit",
+      "id": "Pipes Carrying Water From Source To Field"
+    },
+    {
+      "type": "Benefit",
+      "id": "Distribution Of Certified Seeds"
+    },
+    {
+      "type": "Benefit",
+      "id": "Rebate On Stamp Duty And Registration Charges"
+    },
+    {
+      "type": "Benefit",
+      "id": "Subsidy On The Cost Of Patent Registration"
+    },
+    {
+      "type": "Benefit",
+      "id": "Subsidy On The Cost Of Trade Mark Registration"
+    },
+    {
+      "type": "Benefit",
+      "id": "Reservation For Micro Enterprises"
+    },
+    {
+      "type": "Benefit",
+      "id": "Term Loan Obtained Under Nef Scheme Of Tiic"
+    },
+    {
+      "type": "Benefit",
+      "id": "Low Tension Power Tariff Subsidy"
+    },
+    {
+      "type": "Benefit",
+      "id": "Distribution Of Gypsum"
+    },
+    {
+      "type": "Benefit",
+      "id": "Distribution Of Rhizobium"
+    },
+    {
+      "type": "Benefit",
+      "id": "Distribution Of Soil Health Card"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Farmers Interest Group (Fig)"
+    },
+    {
+      "type": "Scheme",
+      "id": "Training To Farmers"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Farmers"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Small/Marginal Farmers"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Sc/St Farmers"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Women Farmers/Women Groups"
+    },
+    {
+      "type": "Scheme",
+      "id": "Production Of Foundation And Certified Seeds"
+    },
+    {
+      "type": "Scheme",
+      "id": "Distribution Of Nuclear Poly Hedrosis Virus"
+    },
+    {
+      "type": "Benefit",
+      "id": "Subsidy"
+    },
+    {
+      "type": "Eligibility",
+      "id": "Income"
+    },
+    {
+      "type": "Eligibility",
+      "id": "Age From"
+    },
+    {
+      "type": "Eligibility",
+      "id": "Age To"
+    },
+    {
+      "type": "Eligibility",
+      "id": "Community"
+    },
+    {
+      "type": "Applicationprocess",
+      "id": "Assistant Agricultural Officer"
+    },
+    {
+      "type": "Applicationprocess",
+      "id": "Agricultural Officer / Deputy Agricultural Officer"
+    },
+    {
+      "type": "Applicationprocess",
+      "id": "Assistant Director Of Agriculture"
+    },
+    {
+      "type": "Applicationprocess",
+      "id": "Joint Director Of Agriculture"
+    },
+    {
+      "type": "Scheme",
+      "id": "Distribution Of Rhizobium Packets - Oilseeds"
+    },
+    {
+      "type": "Applicationprocess",
+      "id": "Application Submission"
+    }
+  ],
+  "edges": [
+    {
+      "type": "HAS_APPLICATION_PROCESS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Government Of Tamil Nadu",
+      "target": "Agriculture - Farmers Welfare Department",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Agriculture - Farmers Welfare Department",
+      "target": "Unemployed Youth Employment Generation Programme (Uyegp)",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Agriculture - Farmers Welfare Department",
+      "target": "Integrated Scheme For Oilseeds, Oilpalm And Maize (Isopom)",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Agriculture - Farmers Welfare Department",
+      "target": "Micro, Small And Medium Enterprises",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Agriculture - Farmers Welfare Department",
+      "target": "Farmers Training",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Agriculture - Farmers Welfare Department",
+      "target": "Skill Development Training Schemes",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Agriculture - Farmers Welfare Department",
+      "target": "Distribution Of Gypsum",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Agriculture - Farmers Welfare Department",
+      "target": "Distribution Of Rhizobium",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Agriculture - Farmers Welfare Department",
+      "target": "Distribution Of Soil Health Card",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Unemployed Youth Employment Generation Programme (Uyegp)",
+      "target": "Pipes Carrying Water From Source To Field",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Integrated Scheme For Oilseeds, Oilpalm And Maize (Isopom)",
+      "target": "Distribution Of Certified Seeds",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Micro, Small And Medium Enterprises",
+      "target": "Rebate On Stamp Duty And Registration Charges",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Micro, Small And Medium Enterprises",
+      "target": "Subsidy On The Cost Of Patent Registration",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Micro, Small And Medium Enterprises",
+      "target": "Subsidy On The Cost Of Trade Mark Registration",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Micro, Small And Medium Enterprises",
+      "target": "Reservation For Micro Enterprises",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Micro, Small And Medium Enterprises",
+      "target": "Term Loan Obtained Under Nef Scheme Of Tiic",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Micro, Small And Medium Enterprises",
+      "target": "Low Tension Power Tariff Subsidy",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==",
+      "source": "Farmers Training",
+      "target": "Farmers Interest Group (Fig)",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+      "source": "Training To Farmers",
+      "target": "Agriculture - Farmers Welfare Department",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+      "source": "Training To Farmers",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+      "source": "Training To Farmers",
+      "target": "Small/Marginal Farmers",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+      "source": "Training To Farmers",
+      "target": "Sc/St Farmers",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+      "source": "Training To Farmers",
+      "target": "Women Farmers/Women Groups",
+      "key": 0
+    },
+    {
+      "type": "HAS_ELIGIBILITY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Farmers",
+      "target": "Income",
+      "key": 0
+    },
+    {
+      "type": "HAS_ELIGIBILITY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Farmers",
+      "target": "Age From",
+      "key": 0
+    },
+    {
+      "type": "HAS_ELIGIBILITY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Farmers",
+      "target": "Age To",
+      "key": 0
+    },
+    {
+      "type": "HAS_ELIGIBILITY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Farmers",
+      "target": "Community",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+      "source": "Production Of Foundation And Certified Seeds",
+      "target": "Agriculture - Farmers Welfare Department",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+      "source": "Production Of Foundation And Certified Seeds",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+      "target": "Government Of Tamil Nadu",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+      "target": "Subsidy",
+      "key": 0
+    },
+    {
+      "type": "REQUIRES_DOCUMENT",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+      "target": "Assistant Agricultural Officer",
+      "key": 0
+    },
+    {
+      "type": "REQUIRES_DOCUMENT",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+      "target": "Agricultural Officer / Deputy Agricultural Officer",
+      "key": 0
+    },
+    {
+      "type": "REQUIRES_DOCUMENT",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+      "target": "Assistant Director Of Agriculture",
+      "key": 0
+    },
+    {
+      "type": "REQUIRES_DOCUMENT",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+      "source": "Distribution Of Nuclear Poly Hedrosis Virus",
+      "target": "Joint Director Of Agriculture",
+      "key": 0
+    },
+    {
+      "type": "BENEFITS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+      "source": "Distribution Of Rhizobium Packets - Oilseeds",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "type": "OFFERED_BY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+      "source": "Distribution Of Rhizobium Packets - Oilseeds",
+      "target": "Agriculture - Farmers Welfare Department",
+      "key": 0
+    },
+    {
+      "type": "HAS_ELIGIBILITY",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+      "source": "Distribution Of Rhizobium Packets - Oilseeds",
+      "target": "Subsidy",
+      "key": 0
+    },
+    {
+      "type": "HAS_APPLICATION_PROCESS",
+      "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+      "source": "Distribution Of Rhizobium Packets - Oilseeds",
+      "target": "Application Submission",
+      "key": 0
+    }
+  ]
+}
